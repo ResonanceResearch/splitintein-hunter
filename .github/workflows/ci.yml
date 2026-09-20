@@ -1,0 +1,22 @@
+name: Test and build
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: sudo apt-get update && sudo apt-get install -y mmseqs2 hmmer mafft
+      - run: pip install -r requirements.lock && pip install --no-deps -e .
+      - run: ruff check backend scripts migrations
+      - run: ruff format --check backend scripts migrations
+      - run: pytest -q
+      - run: npm ci --prefix frontend && npm run build --prefix frontend
+      - run: docker compose config --quiet

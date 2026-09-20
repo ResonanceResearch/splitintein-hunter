@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "splitintein-hunter"
+version = "0.1.0"
+description = "Traceable comparative-genomics discovery of candidate split inteins"
+requires-python = ">=3.12"
+dependencies = ["fastapi==0.115.12", "uvicorn==0.34.2", "sqlalchemy==2.0.41", "alembic==1.16.1", "biopython==1.88", "httpx==0.28.1", "python-multipart==0.0.20", "pydantic==2.11.5", "pyyaml==6.0.2", "typer==0.16.0", "reportlab==4.5.1"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.5", "ruff==0.11.12"]
+postgres = ["psycopg[binary]==3.2.9"]
+
+[project.scripts]
+sih = "sih.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

@@ -1,0 +1,33 @@
+services:
+  api:
+    build: .
+    image: splitintein-hunter:0.1.0
+    ports:
+      - "127.0.0.1:${SIH_PORT:-8000}:8000"
+    environment:
+      SIH_DATA_DIR: /data
+      NCBI_API_KEY: ${NCBI_API_KEY:-}
+      SIH_TOKEN: ${SIH_TOKEN:-}
+    volumes:
+      - sih-data:/data
+    command: ["sh", "-c", "sih reference /app/references/starter-controls.json && sih reference /app/references/starter-profiles.json && exec sih serve --host 0.0.0.0"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/docs', timeout=5)"]
+      interval: 10s
+      timeout: 6s
+      retries: 10
+    restart: unless-stopped
+  worker:
+    image: splitintein-hunter:0.1.0
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      SIH_DATA_DIR: /data
+      NCBI_API_KEY: ${NCBI_API_KEY:-}
+    volumes:
+      - sih-data:/data
+    command: ["sih", "worker"]
+    restart: unless-stopped
+volumes:
+  sih-data:

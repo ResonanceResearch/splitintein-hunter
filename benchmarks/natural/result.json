@@ -1,0 +1,128 @@
+{
+  "candidate_genes": [
+    "NPUN_RS24610",
+    "NPUN_RS28755"
+  ],
+  "score": 63.0,
+  "classification": "POSSIBLE NATURAL SPLIT INTEIN",
+  "inferred_fragments": [
+    {
+      "kind": "N-extein",
+      "start": 2,
+      "end": 774
+    },
+    {
+      "kind": "IntN",
+      "start": 774,
+      "end": 876
+    },
+    {
+      "kind": "IntC",
+      "start": 0,
+      "end": 37
+    },
+    {
+      "kind": "C-extein",
+      "start": 37,
+      "end": 349
+    }
+  ],
+  "stages": [
+    {
+      "number": 1,
+      "name": "Parse genomes and annotations",
+      "status": "COMPLETED",
+      "explanation": "2 selected genomes; immutable parsed records reused"
+    },
+    {
+      "number": 2,
+      "name": "Extract annotated proteins",
+      "status": "COMPLETED",
+      "explanation": "6876 annotated proteins across the complete project comparator pool"
+    },
+    {
+      "number": 3,
+      "name": "Supplemental local ORFs",
+      "status": "COMPLETED",
+      "explanation": "0 supplemental ORFs added. Six-frame start-to-stop search near partial host matches (plus short CDSs in sensitive mode); linear windows, no origin wrapping."
+    },
+    {
+      "number": 4,
+      "name": "SIH protein-family clustering",
+      "status": "COMPLETED",
+      "explanation": "6361 SIH families; full-length coverage clustering, not official Phams"
+    },
+    {
+      "number": 5,
+      "name": "Known-intein similarity",
+      "status": "COMPLETED",
+      "explanation": "3 raw hits saved with coordinates and database versions"
+    },
+    {
+      "number": 6,
+      "name": "Profile-HMM searches",
+      "status": "COMPLETED",
+      "explanation": "3 raw hits saved with coordinates and database versions"
+    },
+    {
+      "number": 7,
+      "name": "Candidate IntN/IntC fragment evidence",
+      "status": "COMPLETED",
+      "explanation": "10 explicitly labelled IntN/IntC hits. Complete-intein hits are not relabelled as fragments."
+    },
+    {
+      "number": 8,
+      "name": "Fractured-gene reconstruction",
+      "status": "COMPLETED",
+      "explanation": "1 complementary protein pairs; candidates need independent intein evidence"
+    },
+    {
+      "number": 9,
+      "name": "Empty-allele discovery",
+      "status": "COMPLETED",
+      "explanation": "Putative empty alleles stored with exact comparator junction contexts"
+    },
+    {
+      "number": 10,
+      "name": "Contiguous-intein allele discovery",
+      "status": "COMPLETED",
+      "explanation": "0 additional homologous alleles mapped through observed alignments; empty/contiguous state requires both junction flanks"
+    },
+    {
+      "number": 11,
+      "name": "Homing-endonuclease context",
+      "status": "DATABASE NOT INSTALLED",
+      "explanation": "DATABASE NOT INSTALLED: HEG profiles; annotation-only context was checked and retained"
+    },
+    {
+      "number": 12,
+      "name": "Nucleotide artifact assessment",
+      "status": "PARTIAL",
+      "explanation": "0/1 comparative DNA alignments completed; bounded to 25 million cells per locus. Intron/programmed frameshift/bypass mechanisms remain unresolved, never inferred from absence of a simple indel."
+    },
+    {
+      "number": 13,
+      "name": "Neighborhood/synteny comparison",
+      "status": "COMPLETED",
+      "explanation": "Compared flanking internal protein-family memberships where clustering was available"
+    },
+    {
+      "number": 14,
+      "name": "Cross-genome recurrence",
+      "status": "COMPLETED",
+      "explanation": "1 alignment-mapped insertion sites; separate IntN/IntC families and family architecture observations stored"
+    },
+    {
+      "number": 15,
+      "name": "Evidence integration and scoring",
+      "status": "COMPLETED",
+      "explanation": "1 candidates scored with capped evidence groups; scores are not probabilities"
+    },
+    {
+      "number": 16,
+      "name": "Optional remote-homology / structure / PLM",
+      "status": "NOT RUN",
+      "explanation": "Optional local analyses disabled in this run configuration"
+    }
+  ]
+}

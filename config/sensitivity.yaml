@@ -1,0 +1,19 @@
+# 0 = maximum sensitivity, 100 = maximum specificity; linearly interpolated.
+low:
+  min_orf_aa: 10
+  max_pair_distance: 1000000
+  max_evalue: 0.01
+  min_identity: 0.20
+  min_reconstruction_coverage: 0.55
+  max_reference_gap: 40
+  min_tail_aa: 3
+  report_threshold: 0
+high:
+  min_orf_aa: 40
+  max_pair_distance: 1500
+  max_evalue: 0.00000001
+  min_identity: 0.40
+  min_reconstruction_coverage: 0.85
+  max_reference_gap: 10
+  min_tail_aa: 6
+  report_threshold: 65

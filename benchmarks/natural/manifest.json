@@ -1,0 +1,24 @@
+{
+  "purpose": "Natural known-reference recovery control, not held-out calibration or a phage benchmark",
+  "citation": "https://doi.org/10.1016/j.febslet.2006.02.045",
+  "files": {
+    "Ecoli-dnaE-region.gbff": "b6a5c90d245982a5bdfeac1c496cb4b4fca6178337613aeb97c47dbce54c8bd2",
+    "NC_010628.1.gbff": "24b230f91528c853e1ffb699954596e45c876a2aaecea7191c151fbe7388e03f",
+    "NP_414726.1.gp": "998715ada4bbf291df4c86c82573b70e718c88ef9716356d0001e6aedddbcab3"
+  },
+  "source": "NCBI EFetch original records",
+  "accessions": [
+    "NC_010628.1",
+    "NP_414726.1",
+    "NC_000913.3:205126..208608"
+  ],
+  "expected_genes": [
+    "NPUN_RS24610",
+    "NPUN_RS28755"
+  ],
+  "expected_reference_fragment_lengths": {
+    "IntN": 102,
+    "IntC": 36
+  },
+  "genomic_distance_nt": 991338
+}

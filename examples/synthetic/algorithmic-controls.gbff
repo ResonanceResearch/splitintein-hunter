@@ -1,0 +1,529 @@
+LOCUS       synthetic_intact         939 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_intact
+VERSION     synthetic_intact.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_intact
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..831
+                     /locus_tag="synthetic_intact_gp1"
+                     /product="intact synthetic host"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYDEEKKFNYFYANTLYCLYSSLGFRHSSLECIVEPHIFEYQDIEC
+                     HHDQSFFRYEAEVTAPGCVRVRNYHVYVRYGQYEFQHADLLWTSEQHSELNTVFPVQQQ
+                     DTFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgacga ggagaagaag
+      481 ttcaactact tctacgcgaa cacgctgtac tgcctgtaca gcagcctggg gttcaggcac
+      541 agcagcctgg agtgcatagt cgagccgcac atattcgagt accaggacat agagtgccac
+      601 cacgaccaga gcttcttcag gtacgaggcg gaggtcacgg cgccggggtg cgtcagggtc
+      661 aggaactacc acgtctacgt caggtacggg cagtacgagt tccagcacgc ggacctgctg
+      721 tggacgagcg agcagcacag cgagctgaac acggtcttcc cggtccagca gcaggacacg
+      781 ttcgacgagt acgagtgggt caagatagtc gtcctgaact ggcaccagta ataatagtga
+      841 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+      901 tgataatagt gataatagtg ataatagtga taatagtga
+//
+LOCUS       synthetic_contiguous    1215 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_contiguous
+VERSION     synthetic_contiguous.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_contiguous
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..1107
+                     /locus_tag="synthetic_contiguous_gp1"
+                     /product="synthetic occupied allele"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYDCCRTWWKYPWTTKAELYCTAKPRYALAVHYCHQHLLCRRCEQG
+                     LTHFTIDHGKFGISCDLICYSLMWYYITDQIIAAIRPTFYSAAYEKRHNEEKKFNYFYA
+                     NTLYCLYSSLGFRHSSLECIVEPHIFEYQDIECHHDQSFFRYEAEVTAPGCVRVRNYHV
+                     YVRYGQYEFQHADLLWTSEQHSELNTVFPVQQQDTFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgactg ctgcaggacg
+      481 tggtggaagt acccgtggac gacgaaggcg gagctgtact gcacggcgaa gccgaggtac
+      541 gcgctggcgg tccactactg ccaccagcac ctgctgtgca ggaggtgcga gcaggggctg
+      601 acgcacttca cgatagacca cgggaagttc gggataagct gcgacctgat atgctacagc
+      661 ctgatgtggt actacataac ggaccagata atagcggcga taaggccgac gttctacagc
+      721 gcggcgtacg agaagaggca caacgaggag aagaagttca actacttcta cgcgaacacg
+      781 ctgtactgcc tgtacagcag cctggggttc aggcacagca gcctggagtg catagtcgag
+      841 ccgcacatat tcgagtacca ggacatagag tgccaccacg accagagctt cttcaggtac
+      901 gaggcggagg tcacggcgcc ggggtgcgtc agggtcagga actaccacgt ctacgtcagg
+      961 tacgggcagt acgagttcca gcacgcggac ctgctgtgga cgagcgagca gcacagcgag
+     1021 ctgaacacgg tcttcccggt ccagcagcag gacacgttcg acgagtacga gtgggtcaag
+     1081 atagtcgtcc tgaactggca ccagtaataa tagtgataat agtgataata gtgataatag
+     1141 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgata atagtgataa
+     1201 tagtgataat agtga
+//
+LOCUS       synthetic_split         1326 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_split
+VERSION     synthetic_split.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_split
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..666
+                     /locus_tag="synthetic_split_gp1"
+                     /product="hypothetical protein"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYDCCRTWWKYPWTTKAELYCTAKPRYALAVHYCHQHLLCRRCEQG
+                     LTHFTIDHGKFGISCDLICYSL"
+                     /transl_table=11
+     CDS             775..1218
+                     /locus_tag="synthetic_split_gp2"
+                     /product="hypothetical protein"
+                     /translation="MWYYITDQIIAAIRPTFYSAAYEKRHNEEKKFNYFYANTLYCLYS
+                     SLGFRHSSLECIVEPHIFEYQDIECHHDQSFFRYEAEVTAPGCVRVRNYHVYVRYGQYE
+                     FQHADLLWTSEQHSELNTVFPVQQQDTFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgactg ctgcaggacg
+      481 tggtggaagt acccgtggac gacgaaggcg gagctgtact gcacggcgaa gccgaggtac
+      541 gcgctggcgg tccactactg ccaccagcac ctgctgtgca ggaggtgcga gcaggggctg
+      601 acgcacttca cgatagacca cgggaagttc gggataagct gcgacctgat atgctacagc
+      661 ctgtaataat agtgataata gtgataatag tgataatagt gataatagtg ataatagtga
+      721 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgaatgtgg
+      781 tactacataa cggaccagat aatagcggcg ataaggccga cgttctacag cgcggcgtac
+      841 gagaagaggc acaacgagga gaagaagttc aactacttct acgcgaacac gctgtactgc
+      901 ctgtacagca gcctggggtt caggcacagc agcctggagt gcatagtcga gccgcacata
+      961 ttcgagtacc aggacataga gtgccaccac gaccagagct tcttcaggta cgaggcggag
+     1021 gtcacggcgc cggggtgcgt cagggtcagg aactaccacg tctacgtcag gtacgggcag
+     1081 tacgagttcc agcacgcgga cctgctgtgg acgagcgagc agcacagcga gctgaacacg
+     1141 gtcttcccgg tccagcagca ggacacgttc gacgagtacg agtgggtcaa gatagtcgtc
+     1201 ctgaactggc accagtaata atagtgataa tagtgataat agtgataata gtgataatag
+     1261 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgata atagtgataa
+     1321 tagtga
+//
+LOCUS       synthetic_heg           1707 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_heg
+VERSION     synthetic_heg.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_heg
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..666
+                     /locus_tag="synthetic_heg_gp1"
+                     /product="hypothetical protein"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYDCCRTWWKYPWTTKAELYCTAKPRYALAVHYCHQHLLCRRCEQG
+                     LTHFTIDHGKFGISCDLICYSL"
+                     /transl_table=11
+     CDS             775..1047
+                     /locus_tag="synthetic_heg_gp2"
+                     /product="HNH homing endonuclease"
+                     /translation="MQYGHRYIDIQFWSLKGAPYLPPDERILWLHLHVCSEYDWIRHEN
+                     SYHPATAEYNETIFKEFEDVSFAYGAWPDAKCTQWCQHKSWNLRP"
+                     /transl_table=11
+     CDS             1156..1599
+                     /locus_tag="synthetic_heg_gp3"
+                     /product="hypothetical protein"
+                     /translation="MWYYITDQIIAAIRPTFYSAAYEKRHNEEKKFNYFYANTLYCLYS
+                     SLGFRHSSLECIVEPHIFEYQDIECHHDQSFFRYEAEVTAPGCVRVRNYHVYVRYGQYE
+                     FQHADLLWTSEQHSELNTVFPVQQQDTFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgactg ctgcaggacg
+      481 tggtggaagt acccgtggac gacgaaggcg gagctgtact gcacggcgaa gccgaggtac
+      541 gcgctggcgg tccactactg ccaccagcac ctgctgtgca ggaggtgcga gcaggggctg
+      601 acgcacttca cgatagacca cgggaagttc gggataagct gcgacctgat atgctacagc
+      661 ctgtaataat agtgataata gtgataatag tgataatagt gataatagtg ataatagtga
+      721 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgaatgcag
+      781 tacgggcaca ggtacataga catacagttc tggagcctga agggggcgcc gtacctgccg
+      841 ccggacgaga ggatactgtg gctgcacctg cacgtctgca gcgagtacga ctggataagg
+      901 cacgagaaca gctaccaccc ggcgacggcg gagtacaacg agacgatatt caaggagttc
+      961 gaggacgtca gcttcgcgta cggggcgtgg ccggacgcga agtgcacgca gtggtgccag
+     1021 cacaagagct ggaacctgag gccgtaataa tagtgataat agtgataata gtgataatag
+     1081 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgata atagtgataa
+     1141 tagtgataat agtgaatgtg gtactacata acggaccaga taatagcggc gataaggccg
+     1201 acgttctaca gcgcggcgta cgagaagagg cacaacgagg agaagaagtt caactacttc
+     1261 tacgcgaaca cgctgtactg cctgtacagc agcctggggt tcaggcacag cagcctggag
+     1321 tgcatagtcg agccgcacat attcgagtac caggacatag agtgccacca cgaccagagc
+     1381 ttcttcaggt acgaggcgga ggtcacggcg ccggggtgcg tcagggtcag gaactaccac
+     1441 gtctacgtca ggtacgggca gtacgagttc cagcacgcgg acctgctgtg gacgagcgag
+     1501 cagcacagcg agctgaacac ggtcttcccg gtccagcagc aggacacgtt cgacgagtac
+     1561 gagtgggtca agatagtcgt cctgaactgg caccagtaat aatagtgata atagtgataa
+     1621 tagtgataat agtgataata gtgataatag tgataatagt gataatagtg ataatagtga
+     1681 taatagtgat aatagtgata atagtga
+//
+LOCUS       synthetic_missing       1326 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_missing
+VERSION     synthetic_missing.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_missing
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..666
+                     /locus_tag="synthetic_missing_gp1"
+                     /product="hypothetical protein"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYDCCRTWWKYPWTTKAELYCTAKPRYALAVHYCHQHLLCRRCEQG
+                     LTHFTIDHGKFGISCDLICYSL"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgactg ctgcaggacg
+      481 tggtggaagt acccgtggac gacgaaggcg gagctgtact gcacggcgaa gccgaggtac
+      541 gcgctggcgg tccactactg ccaccagcac ctgctgtgca ggaggtgcga gcaggggctg
+      601 acgcacttca cgatagacca cgggaagttc gggataagct gcgacctgat atgctacagc
+      661 ctgtaataat agtgataata gtgataatag tgataatagt gataatagtg ataatagtga
+      721 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgaatgtgg
+      781 tactacataa cggaccagat aatagcggcg ataaggccga cgttctacag cgcggcgtac
+      841 gagaagaggc acaacgagga gaagaagttc aactacttct acgcgaacac gctgtactgc
+      901 ctgtacagca gcctggggtt caggcacagc agcctggagt gcatagtcga gccgcacata
+      961 ttcgagtacc aggacataga gtgccaccac gaccagagct tcttcaggta cgaggcggag
+     1021 gtcacggcgc cggggtgcgt cagggtcagg aactaccacg tctacgtcag gtacgggcag
+     1081 tacgagttcc agcacgcgga cctgctgtgg acgagcgagc agcacagcga gctgaacacg
+     1141 gtcttcccgg tccagcagca ggacacgttc gacgagtacg agtgggtcaa gatagtcgtc
+     1201 ctgaactggc accagtaata atagtgataa tagtgataat agtgataata gtgataatag
+     1261 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgata atagtgataa
+     1321 tagtga
+//
+LOCUS       synthetic_frameshift     946 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_frameshift
+VERSION     synthetic_frameshift.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_frameshift
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..471
+                     /locus_tag="synthetic_frameshift_gp1"
+                     /product="fractured host"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYD"
+                     /transl_table=11
+     CDS             473..838
+                     /locus_tag="synthetic_frameshift_gp2"
+                     /product="fractured host"
+                     /translation="MEEKKFNYFYANTLYCLYSSLGFRHSSLECIVEPHIFEYQDIECH
+                     HDQSFFRYEAEVTAPGCVRVRNYHVYVRYGQYEFQHADLLWTSEQHSELNTVFPVQQQD
+                     TFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgacta aaatggagga
+      481 gaagaagttc aactacttct acgcgaacac gctgtactgc ctgtacagca gcctggggtt
+      541 caggcacagc agcctggagt gcatagtcga gccgcacata ttcgagtacc aggacataga
+      601 gtgccaccac gaccagagct tcttcaggta cgaggcggag gtcacggcgc cggggtgcgt
+      661 cagggtcagg aactaccacg tctacgtcag gtacgggcag tacgagttcc agcacgcgga
+      721 cctgctgtgg acgagcgagc agcacagcga gctgaacacg gtcttcccgg tccagcagca
+      781 ggacacgttc gacgagtacg agtgggtcaa gatagtcgtc ctgaactggc accagtaata
+      841 atagtgataa tagtgataat agtgataata gtgataatag tgataatagt gataatagtg
+      901 ataatagtga taatagtgat aatagtgata atagtgataa tagtga
+//
+LOCUS       synthetic_stop           945 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_stop
+VERSION     synthetic_stop.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_stop
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..471
+                     /locus_tag="synthetic_stop_gp1"
+                     /product="premature stop"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYD"
+                     /transl_table=11
+     CDS             472..837
+                     /locus_tag="synthetic_stop_gp2"
+                     /product="downstream fragment"
+                     /translation="MEEKKFNYFYANTLYCLYSSLGFRHSSLECIVEPHIFEYQDIECH
+                     HDQSFFRYEAEVTAPGCVRVRNYHVYVRYGQYEFQHADLLWTSEQHSELNTVFPVQQQD
+                     TFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgacta aatggaggag
+      481 aagaagttca actacttcta cgcgaacacg ctgtactgcc tgtacagcag cctggggttc
+      541 aggcacagca gcctggagtg catagtcgag ccgcacatat tcgagtacca ggacatagag
+      601 tgccaccacg accagagctt cttcaggtac gaggcggagg tcacggcgcc ggggtgcgtc
+      661 agggtcagga actaccacgt ctacgtcagg tacgggcagt acgagttcca gcacgcggac
+      721 ctgctgtgga cgagcgagca gcacagcgag ctgaacacgg tcttcccggt ccagcagcag
+      781 gacacgttcg acgagtacga gtgggtcaag atagtcgtcc tgaactggca ccagtaataa
+      841 tagtgataat agtgataata gtgataatag tgataatagt gataatagtg ataatagtga
+      901 taatagtgat aatagtgata atagtgataa tagtgataat agtga
+//
+LOCUS       synthetic_unrelated     1743 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_unrelated
+VERSION     synthetic_unrelated.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_unrelated
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..831
+                     /locus_tag="synthetic_unrelated_gp1"
+                     /product="complete host"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYDEEKKFNYFYANTLYCLYSSLGFRHSSLECIVEPHIFEYQDIEC
+                     HHDQSFFRYEAEVTAPGCVRVRNYHVYVRYGQYEFQHADLLWTSEQHSELNTVFPVQQQ
+                     DTFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+     CDS             940..1635
+                     /locus_tag="synthetic_unrelated_gp2"
+                     /product="unrelated complete protein"
+                     /translation="MWPQLYNSGVSNCDFASCCYWYYIYGIVAKCPRAIEAAPYCIQDS
+                     DAACTFYLCPTAIFKRVRNRSQCFIKTNDPCECYDIQPTIPVIIGCYVNSQPFNHWEDL
+                     FGNEESIGLELWWSWVQVSRHNGYQPPGSYIPYTQYPYAHVWDGNYQFVRNVSCASGFR
+                     LAPCNCNLANWRHVPRNFPPEDKHYQGCRNRGVGIRNSGQTKHLPVQCVIEWDCWYEGS
+                     TKIRQYHIA"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgacga ggagaagaag
+      481 ttcaactact tctacgcgaa cacgctgtac tgcctgtaca gcagcctggg gttcaggcac
+      541 agcagcctgg agtgcatagt cgagccgcac atattcgagt accaggacat agagtgccac
+      601 cacgaccaga gcttcttcag gtacgaggcg gaggtcacgg cgccggggtg cgtcagggtc
+      661 aggaactacc acgtctacgt caggtacggg cagtacgagt tccagcacgc ggacctgctg
+      721 tggacgagcg agcagcacag cgagctgaac acggtcttcc cggtccagca gcaggacacg
+      781 ttcgacgagt acgagtgggt caagatagtc gtcctgaact ggcaccagta ataatagtga
+      841 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+      901 tgataatagt gataatagtg ataatagtga taatagtgaa tgtggccgca gctgtacaac
+      961 agcggggtca gcaactgcga cttcgcgagc tgctgctact ggtactacat atacgggata
+     1021 gtcgcgaagt gcccgagggc gatagaggcg gcgccgtact gcatacagga cagcgacgcg
+     1081 gcgtgcacgt tctacctgtg cccgacggcg atattcaaga gggtcaggaa caggagccag
+     1141 tgcttcataa agacgaacga cccgtgcgag tgctacgaca tacagccgac gataccggtc
+     1201 ataatagggt gctacgtcaa cagccagccg ttcaaccact gggaggacct gttcgggaac
+     1261 gaggagagca tagggctgga gctgtggtgg agctgggtcc aggtcagcag gcacaacggg
+     1321 taccagccgc cggggagcta cataccgtac acgcagtacc cgtacgcgca cgtctgggac
+     1381 gggaactacc agttcgtcag gaacgtcagc tgcgcgagcg ggttcaggct ggcgccgtgc
+     1441 aactgcaacc tggcgaactg gaggcacgtc ccgaggaact tcccgccgga ggacaagcac
+     1501 taccaggggt gcaggaacag gggggtcggg ataaggaaca gcgggcagac gaagcacctg
+     1561 ccggtccagt gcgtcataga gtgggactgc tggtacgagg ggagcacgaa gataaggcag
+     1621 taccacatag cgtaataata gtgataatag tgataatagt gataatagtg ataatagtga
+     1681 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+     1741 tga
+//
+LOCUS       synthetic_opposite      1326 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_opposite
+VERSION     synthetic_opposite.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_opposite
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..666
+                     /locus_tag="synthetic_opposite_gp1"
+                     /product="hypothetical protein"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYDCCRTWWKYPWTTKAELYCTAKPRYALAVHYCHQHLLCRRCEQG
+                     LTHFTIDHGKFGISCDLICYSL"
+                     /transl_table=11
+     CDS             complement(775..1218)
+                     /locus_tag="synthetic_opposite_gp2"
+                     /product="hypothetical protein"
+                     /translation="MWYYITDQIIAAIRPTFYSAAYEKRHNEEKKFNYFYANTLYCLYS
+                     SLGFRHSSLECIVEPHIFEYQDIECHHDQSFFRYEAEVTAPGCVRVRNYHVYVRYGQYE
+                     FQHADLLWTSEQHSELNTVFPVQQQDTFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgactg ctgcaggacg
+      481 tggtggaagt acccgtggac gacgaaggcg gagctgtact gcacggcgaa gccgaggtac
+      541 gcgctggcgg tccactactg ccaccagcac ctgctgtgca ggaggtgcga gcaggggctg
+      601 acgcacttca cgatagacca cgggaagttc gggataagct gcgacctgat atgctacagc
+      661 ctgtaataat agtgataata gtgataatag tgataatagt gataatagtg ataatagtga
+      721 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgattactg
+      781 gtgccagttc aggacgacta tcttgaccca ctcgtactcg tcgaacgtgt cctgctgctg
+      841 gaccgggaag accgtgttca gctcgctgtg ctgctcgctc gtccacagca ggtccgcgtg
+      901 ctggaactcg tactgcccgt acctgacgta gacgtggtag ttcctgaccc tgacgcaccc
+      961 cggcgccgtg acctccgcct cgtacctgaa gaagctctgg tcgtggtggc actctatgtc
+     1021 ctggtactcg aatatgtgcg gctcgactat gcactccagg ctgctgtgcc tgaaccccag
+     1081 gctgctgtac aggcagtaca gcgtgttcgc gtagaagtag ttgaacttct tctcctcgtt
+     1141 gtgcctcttc tcgtacgccg cgctgtagaa cgtcggcctt atcgccgcta ttatctggtc
+     1201 cgttatgtag taccacatta atagtgataa tagtgataat agtgataata gtgataatag
+     1261 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgata atagtgataa
+     1321 tagtga
+//
+LOCUS       synthetic_divergent     1326 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_divergent
+VERSION     synthetic_divergent.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_divergent
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             109..666
+                     /locus_tag="synthetic_divergent_gp1"
+                     /product="hypothetical protein"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYDLSYCILDCSIGFKGHDITFHTLGQECRRCLLHQHCYHVALAYR
+                     PKATCYLEAKTTWPYKWWTRCC"
+                     /transl_table=11
+     CDS             775..1218
+                     /locus_tag="synthetic_divergent_gp2"
+                     /product="hypothetical protein"
+                     /translation="MNHRKEYAASYFTPRIAAIIQDTIYYWEEKKFNYFYANTLYCLYS
+                     SLGFRHSSLECIVEPHIFEYQDIECHHDQSFFRYEAEVTAPGCVRVRNYHVYVRYGQYE
+                     FQHADLLWTSEQHSELNTVFPVQQQDTFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgaat ggagttcttc
+      121 tggagggggc acgacgtcca gacgcacgag tacataaaca agccggcgca catagactgc
+      181 cacataacga tagagtacca cttcgacagc ccgcagatag ggatattcag cagcacgccg
+      241 aacccgatat gcgaggcgag cataaagcag atattcggga gctgcaaccc gtactggtgc
+      301 ataggggagg tcgcgccgta cacggtccac gcgccgagga ggtaccaggc gctgctgagc
+      361 ataacgagcg cgaacgggca gtaccacgag gtccactgca acctggtctt caacttctgc
+      421 aagctgtgcg tctgggtcaa ctgggcgctg aggccgagga actacgacct gagctactgc
+      481 atactggact gcagcatagg gttcaagggg cacgacataa cgttccacac gctggggcag
+      541 gagtgcagga ggtgcctgct gcaccagcac tgctaccacg tcgcgctggc gtacaggccg
+      601 aaggcgacgt gctacctgga ggcgaagacg acgtggccgt acaagtggtg gacgaggtgc
+      661 tgctaataat agtgataata gtgataatag tgataatagt gataatagtg ataatagtga
+      721 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgaatgaac
+      781 cacaggaagg agtacgcggc gagctacttc acgccgagga tagcggcgat aatacaggac
+      841 acgatatact actgggagga gaagaagttc aactacttct acgcgaacac gctgtactgc
+      901 ctgtacagca gcctggggtt caggcacagc agcctggagt gcatagtcga gccgcacata
+      961 ttcgagtacc aggacataga gtgccaccac gaccagagct tcttcaggta cgaggcggag
+     1021 gtcacggcgc cggggtgcgt cagggtcagg aactaccacg tctacgtcag gtacgggcag
+     1081 tacgagttcc agcacgcgga cctgctgtgg acgagcgagc agcacagcga gctgaacacg
+     1141 gtcttcccgg tccagcagca ggacacgttc gacgagtacg agtgggtcaa gatagtcgtc
+     1201 ctgaactggc accagtaata atagtgataa tagtgataat agtgataata gtgataatag
+     1261 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgata atagtgataa
+     1321 tagtga
+//
+LOCUS       synthetic_minus         1326 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  SYNTHETIC ALGORITHMIC TEST; NOT A NATURAL INTEIN.
+ACCESSION   synthetic_minus
+VERSION     synthetic_minus.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  synthetic_minus
+            .
+COMMENT     Invented sequences for software testing, no experimental evidence
+FEATURES             Location/Qualifiers
+     CDS             complement(109..552)
+                     /locus_tag="synthetic_minus_gp1"
+                     /product="hypothetical protein"
+                     /translation="MWYYITDQIIAAIRPTFYSAAYEKRHNEEKKFNYFYANTLYCLYS
+                     SLGFRHSSLECIVEPHIFEYQDIECHHDQSFFRYEAEVTAPGCVRVRNYHVYVRYGQYE
+                     FQHADLLWTSEQHSELNTVFPVQQQDTFDEYEWVKIVVLNWHQ"
+                     /transl_table=11
+     CDS             complement(661..1218)
+                     /locus_tag="synthetic_minus_gp2"
+                     /product="hypothetical protein"
+                     /translation="MEFFWRGHDVQTHEYINKPAHIDCHITIEYHFDSPQIGIFSSTPN
+                     PICEASIKQIFGSCNPYWCIGEVAPYTVHAPRRYQALLSITSANGQYHEVHCNLVFNFC
+                     KLCVWVNWALRPRNYDCCRTWWKYPWTTKAELYCTAKPRYALAVHYCHQHLLCRRCEQG
+                     LTHFTIDHGKFGISCDLICYSL"
+                     /transl_table=11
+ORIGIN
+        1 taatagtgat aatagtgata atagtgataa tagtgataat agtgataata gtgataatag
+       61 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgatt actggtgcca
+      121 gttcaggacg actatcttga cccactcgta ctcgtcgaac gtgtcctgct gctggaccgg
+      181 gaagaccgtg ttcagctcgc tgtgctgctc gctcgtccac agcaggtccg cgtgctggaa
+      241 ctcgtactgc ccgtacctga cgtagacgtg gtagttcctg accctgacgc accccggcgc
+      301 cgtgacctcc gcctcgtacc tgaagaagct ctggtcgtgg tggcactcta tgtcctggta
+      361 ctcgaatatg tgcggctcga ctatgcactc caggctgctg tgcctgaacc ccaggctgct
+      421 gtacaggcag tacagcgtgt tcgcgtagaa gtagttgaac ttcttctcct cgttgtgcct
+      481 cttctcgtac gccgcgctgt agaacgtcgg ccttatcgcc gctattatct ggtccgttat
+      541 gtagtaccac attaatagtg ataatagtga taatagtgat aatagtgata atagtgataa
+      601 tagtgataat agtgataata gtgataatag tgataatagt gataatagtg ataatagtga
+      661 ttacaggctg tagcatatca ggtcgcagct tatcccgaac ttcccgtggt ctatcgtgaa
+      721 gtgcgtcagc ccctgctcgc acctcctgca cagcaggtgc tggtggcagt agtggaccgc
+      781 cagcgcgtac ctcggcttcg ccgtgcagta cagctccgcc ttcgtcgtcc acgggtactt
+      841 ccaccacgtc ctgcagcagt cgtagttcct cggcctcagc gcccagttga cccagacgca
+      901 cagcttgcag aagttgaaga ccaggttgca gtggacctcg tggtactgcc cgttcgcgct
+      961 cgttatgctc agcagcgcct ggtacctcct cggcgcgtgg accgtgtacg gcgcgacctc
+     1021 ccctatgcac cagtacgggt tgcagctccc gaatatctgc tttatgctcg cctcgcatat
+     1081 cgggttcggc gtgctgctga atatccctat ctgcgggctg tcgaagtggt actctatcgt
+     1141 tatgtggcag tctatgtgcg ccggcttgtt tatgtactcg tgcgtctgga cgtcgtgccc
+     1201 cctccagaag aactccatta atagtgataa tagtgataat agtgataata gtgataatag
+     1261 tgataatagt gataatagtg ataatagtga taatagtgat aatagtgata atagtgataa
+     1321 tagtga
+//

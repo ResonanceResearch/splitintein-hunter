@@ -1,0 +1,28 @@
+{
+  "name": "SIH verified starter controls",
+  "version": "2026-09-19.2",
+  "kind": "intein_fasta",
+  "source": "https://www.uniprot.org/; https://www.rcsb.org/structure/4QFQ",
+  "license": "UniProt CC BY 4.0; cite UniProt and primary publications; PDB data CC0",
+  "text": ">Npu_DnaE_IntN\nCLSYETEILTVEYGLLPIGKIVEKRIECTVYSVDNNGNIYTQPVAQWHDRGEQEVFEYCLEDGSLIRATKDHKFMTVDGQMLPIDEIFERELDLMRVDNLPN\n>Npu_DnaE_IntC\nMIKIATRKYLGKQNVYDIGVERDHNFALKNGFIASN\n>Bethlehem_DnaB_classIII\nPLALNTEVPTPSGWTTVGDLSVGDYVLGSDGQPHRVQRETPVLEGLATYVVRFDDGTEITASASHGWTTQRLTGHGDSYETVTVTTEELAQTVTNSKGRKRHRIPVVGMELPNQELPLDPWFLGLWLGDGATSDSTVSFDYRLRDEYATLLKPLVQEFQTVVWDNPVPGTNVGTFRIKNNDRTQDDKSIRSLLRKAGVLGNKHIPAAYMQAGTDQRFELLRGLIDSDGGIDSVGRAYFVNANRNLVYQFQELVVGLGFRCTVREHGGDGALRAEFNPGNAVRVSNLAYKFERQRPYSSRNRSQHRWVESVTPVESVPVKCIGIDTEDHLFQVSRSRILTHN\n",
+  "entries": [
+    {
+      "name": "Npu_DnaE_IntN",
+      "kind": "IntN",
+      "experimental": true,
+      "citation": "https://doi.org/10.1016/j.febslet.2006.02.045; natural Npu DnaE; sequence verified with UniProt B2J066 775\u2013876 / B2J821 1\u201336 and PDB 4QFQ SIFTS"
+    },
+    {
+      "name": "Npu_DnaE_IntC",
+      "kind": "IntC",
+      "experimental": true,
+      "citation": "https://doi.org/10.1016/j.febslet.2006.02.045; natural Npu DnaE; sequence verified with UniProt B2J066 775\u2013876 / B2J821 1\u201336 and PDB 4QFQ SIFTS"
+    },
+    {
+      "name": "Bethlehem_DnaB_classIII",
+      "kind": "complete",
+      "experimental": true,
+      "citation": "https://pubmed.ncbi.nlm.nih.gov/19940146/; contiguous class III control, NOT natural split; Q5J5L3 residues 141\u2013481 inferred by matching both published extein flanks, length and catalytic positions"
+    }
+  ]
+}

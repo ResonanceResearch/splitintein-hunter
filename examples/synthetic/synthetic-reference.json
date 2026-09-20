@@ -1,0 +1,28 @@
+{
+  "name": "SYNTHETIC TEST ONLY",
+  "version": "fixture-1",
+  "kind": "intein_fasta",
+  "source": "scripts/synthetic.py; invented algorithmic controls",
+  "license": "CC0 synthetic sequences",
+  "text": ">synthetic_IntN\nCCRTWWKYPWTTKAELYCTAKPRYALAVHYCHQHLLCRRCEQGLTHFTIDHGKFGISCDLICYSL\n>synthetic_IntC\nMWYYITDQIIAAIRPTFYSAAYEKRHN\n>synthetic_complete\nCCRTWWKYPWTTKAELYCTAKPRYALAVHYCHQHLLCRRCEQGLTHFTIDHGKFGISCDLICYSLMWYYITDQIIAAIRPTFYSAAYEKRHN\n",
+  "entries": [
+    {
+      "name": "synthetic_IntN",
+      "kind": "IntN",
+      "citation": "Synthetic fixture; NOT a validated natural intein",
+      "experimental": false
+    },
+    {
+      "name": "synthetic_IntC",
+      "kind": "IntC",
+      "citation": "Synthetic fixture; NOT a validated natural intein",
+      "experimental": false
+    },
+    {
+      "name": "synthetic_complete",
+      "kind": "complete",
+      "citation": "Synthetic fixture; NOT a validated natural intein",
+      "experimental": false
+    }
+  ]
+}

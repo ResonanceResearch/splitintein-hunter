@@ -1,0 +1,35 @@
+version: initial-heuristic-1
+# Uncalibrated evidence scores, never probabilities. Per-group caps prevent double counting.
+group_caps:
+  reconstruction: 32
+  intein_sequence: 30
+  comparative: 22
+  context: 8
+  artifacts: 40
+weights:
+  reconstruction: 22
+  complementary_tails: 3
+  empty_allele: 8
+  complementary_hmm: 22
+  complementary_homology: 20
+  single_intein_hit: 6
+  contiguous_allele: 10
+  recurrence: 4
+  synteny: 4
+  same_strand: 2
+  adjacent: 2
+  endonuclease_domain: 3
+  endonuclease_annotation: 1
+  no_intein_evidence: -8
+  opposite_strand: -8
+  near_complete_match: -16
+  overlapping_reference: -12
+  dna_single_indel: -24
+  dna_internal_stop: -18
+  possible_frameshift: -18
+  possible_stop: -12
+  nonadjacent: -2
+classification:
+  likely_score: 70
+  possible_score: 40
+  minimum_independent_groups: 3

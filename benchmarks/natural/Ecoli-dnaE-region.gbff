@@ -1,0 +1,257 @@
+LOCUS       NC_000913               3483 bp    DNA     linear   CON 02-SEP-2026
+DEFINITION  Escherichia coli str. K-12 substr. MG1655, complete genome.
+ACCESSION   NC_000913 REGION: 205126..208608
+VERSION     NC_000913.3
+DBLINK      BioProject: PRJNA57779
+            BioSample: SAMN02604091
+KEYWORDS    RefSeq.
+SOURCE      Escherichia coli str. K-12 substr. MG1655
+  ORGANISM  Escherichia coli str. K-12 substr. MG1655
+            Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria;
+            Enterobacterales; Enterobacteriaceae; Escherichia.
+REFERENCE   1  (bases 1 to 3483)
+  AUTHORS   Riley,M., Abe,T., Arnaud,M.B., Berlyn,M.K., Blattner,F.R.,
+            Chaudhuri,R.R., Glasner,J.D., Horiuchi,T., Keseler,I.M., Kosuge,T.,
+            Mori,H., Perna,N.T., Plunkett,G. III, Rudd,K.E., Serres,M.H.,
+            Thomas,G.H., Thomson,N.R., Wishart,D. and Wanner,B.L.
+  TITLE     Escherichia coli K-12: a cooperatively developed annotation
+            snapshot--2005
+  JOURNAL   Nucleic Acids Res. 34 (1), 1-9 (2006)
+   PUBMED   16397293
+REFERENCE   2  (bases 1 to 3483)
+  AUTHORS   Hayashi,K., Morooka,N., Yamamoto,Y., Fujita,K., Isono,K., Choi,S.,
+            Ohtsubo,E., Baba,T., Wanner,B.L., Mori,H. and Horiuchi,T.
+  TITLE     Highly accurate genome sequences of Escherichia coli K-12 strains
+            MG1655 and W3110
+  JOURNAL   Mol. Syst. Biol. 2, 2006 (2006)
+   PUBMED   16738553
+REFERENCE   3  (bases 1 to 3483)
+  AUTHORS   Blattner,F.R., Plunkett,G. III, Bloch,C.A., Perna,N.T., Burland,V.,
+            Riley,M., Collado-Vides,J., Glasner,J.D., Rode,C.K., Mayhew,G.F.,
+            Gregor,J., Davis,N.W., Kirkpatrick,H.A., Goeden,M.A., Rose,D.J.,
+            Mau,B. and Shao,Y.
+  TITLE     The complete genome sequence of Escherichia coli K-12
+  JOURNAL   Science 277 (5331), 1453-1462 (1997)
+   PUBMED   9278503
+REFERENCE   4  (bases 1 to 3483)
+  AUTHORS   Arnaud,M., Berlyn,M.K.B., Blattner,F.R., Galperin,M.Y.,
+            Glasner,J.D., Horiuchi,T., Kosuge,T., Mori,H., Perna,N.T.,
+            Plunkett,G. III, Riley,M., Rudd,K.E., Serres,M.H., Thomas,G.H. and
+            Wanner,B.L.
+  TITLE     Workshop on Annotation of Escherichia coli K-12
+  JOURNAL   Unpublished
+  REMARK    Woods Hole, Mass., on 14-18 November 2003 (sequence corrections)
+REFERENCE   5  (bases 1 to 3483)
+  AUTHORS   Glasner,J.D., Perna,N.T., Plunkett,G. III, Anderson,B.D.,
+            Bockhorst,J., Hu,J.C., Riley,M., Rudd,K.E. and Serres,M.H.
+  TITLE     ASAP: Escherichia coli K-12 strain MG1655 version m56
+  JOURNAL   Unpublished
+  REMARK    ASAP download 10 June 2004 (annotation updates)
+REFERENCE   6  (bases 1 to 3483)
+  AUTHORS   Hayashi,K., Morooka,N., Mori,H. and Horiuchi,T.
+  TITLE     A more accurate sequence comparison between genomes of Escherichia
+            coli K12 W3110 and MG1655 strains
+  JOURNAL   Unpublished
+  REMARK    GenBank accessions AG613214 to AG613378 (sequence corrections)
+REFERENCE   7  (bases 1 to 3483)
+  AUTHORS   Perna,N.T.
+  TITLE     Escherichia coli K-12 MG1655 yqiK-rfaE intergenic region, genomic
+            sequence correction
+  JOURNAL   Unpublished
+  REMARK    GenBank accession AY605712 (sequence corrections)
+REFERENCE   8  (bases 1 to 3483)
+  AUTHORS   Rudd,K.E.
+  TITLE     A manual approach to accurate translation start site annotation: an
+            E. coli K-12 case study
+  JOURNAL   Unpublished
+REFERENCE   9  (bases 1 to 3483)
+  CONSRTM   NCBI Genome Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-JUL-2025) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   10 (bases 1 to 3483)
+  AUTHORS   Auchincloss,A.H., Kothari,A., Karp,P.D., Moore,L.R. and Plunkett,G.
+            III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-NOV-2024) EcoCyc Project, SRI International, Menlo
+            Park, CA 94025, USA
+  REMARK    Protein update by submitter
+REFERENCE   11 (bases 1 to 3483)
+  AUTHORS   Blattner,F.R. and Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-JUL-2014) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+  REMARK    Protein update by submitter
+REFERENCE   12 (bases 1 to 3483)
+  AUTHORS   Blattner,F.R. and Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (15-NOV-2013) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+  REMARK    Protein update by submitter
+REFERENCE   13 (bases 1 to 3483)
+  AUTHORS   Blattner,F.R. and Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-SEP-2013) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+  REMARK    Sequence update by submitter
+REFERENCE   14 (bases 1 to 3483)
+  AUTHORS   Rudd,K.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-FEB-2013) Department of Biochemistry and Molecular
+            Biology, University of Miami Miller School of Medicine, 118 Gautier
+            Bldg., Miami, FL 33136, USA
+  REMARK    Sequence update by submitter
+REFERENCE   15 (bases 1 to 3483)
+  AUTHORS   Rudd,K.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-APR-2007) Department of Biochemistry and Molecular
+            Biology, University of Miami Miller School of Medicine, 118 Gautier
+            Bldg., Miami, FL 33136, USA
+  REMARK    Annotation update from ecogene.org as a multi-database
+            collaboration
+REFERENCE   16 (bases 1 to 3483)
+  AUTHORS   Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-FEB-2006) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+  REMARK    Protein updates by submitter
+REFERENCE   17 (bases 1 to 3483)
+  AUTHORS   Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUN-2004) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+  REMARK    Sequence update by submitter
+REFERENCE   18 (bases 1 to 3483)
+  AUTHORS   Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-OCT-1998) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+REFERENCE   19 (bases 1 to 3483)
+  AUTHORS   Blattner,F.R. and Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-SEP-1997) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+REFERENCE   20 (bases 1 to 3483)
+  AUTHORS   Blattner,F.R. and Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-JAN-1997) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence is identical to U00096.
+            
+            On Nov 3, 2013 this sequence version replaced NC_000913.2.
+            Protein update by submitter; annotation updates are derived from
+            EcoCyc https://ecocyc.org/.  Suggestions for updates can be sent to
+            biocyc-support@ai.sri.com. This update was generated from a
+            collaboration  that includes EcoCyc, the University of Wisconsin,
+            UniProtKB/Swiss-Prot, and the National Center for Biotechnology
+            Information (NCBI).
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..3483
+                     /organism="Escherichia coli str. K-12 substr. MG1655"
+                     /mol_type="genomic DNA"
+                     /strain="K-12"
+                     /sub_strain="MG1655"
+                     /db_xref="taxon:511145"
+     gene            1..3483
+                     /gene="dnaE"
+                     /locus_tag="b0184"
+                     /gene_synonym="ECK0183; polC; sdgC"
+                     /db_xref="ECOCYC:EG10238"
+                     /db_xref="GeneID:944877"
+     CDS             1..3483
+                     /gene="dnaE"
+                     /locus_tag="b0184"
+                     /gene_synonym="ECK0183; polC; sdgC"
+                     /EC_number="2.7.7.7"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="DNA polymerase III subunit alpha"
+                     /protein_id="NP_414726.1"
+                     /db_xref="UniProtKB/Swiss-Prot:P10443"
+                     /db_xref="ECOCYC:EG10238"
+                     /db_xref="GeneID:944877"
+                     /translation="MSEPRFVHLRVHSDYSMIDGLAKTAPLVKKAAALGMPALAITDF
+                     TNLCGLVKFYGAGHGAGIKPIVGADFNVQCDLLGDELTHLTVLAANNTGYQNLTLLIS
+                     KAYQRGYGAAGPIIDRDWLIELNEGLILLSGGRMGDVGRSLLRGNSALVDECVAFYEE
+                     HFPDRYFLELIRTGRPDEESYLHAAVELAEARGLPVVATNDVRFIDSSDFDAHEIRVA
+                     IHDGFTLDDPKRPRNYSPQQYMRSEEEMCELFADIPEALANTVEIAKRCNVTVRLGEY
+                     FLPQFPTGDMSTEDYLVKRAKEGLEERLAFLFPDEEERLKRRPEYDERLETELQVINQ
+                     MGFPGYFLIVMEFIQWSKDNGVPVGPGRGSGAGSLVAYALKITDLDPLEFDLLFERFL
+                     NPERVSMPDFDVDFCMEKRDQVIEHVADMYGRDAVSQIITFGTMAAKAVIRDVGRVLG
+                     HPYGFVDRISKLIPPDPGMTLAKAFEAEPQLPEIYEADEEVKALIDMARKLEGVTRNA
+                     GKHAGGVVIAPTKITDFAPLYCDEEGKHPVTQFDKSDVEYAGLVKFDFLGLRTLTIIN
+                     WALEMINKRRAKNGEPPLDIAAIPLDDKKSFDMLQRSETTAVFQLESRGMKDLIKRLQ
+                     PDCFEDMIALVALFRPGPLQSGMVDNFIDRKHGREEISYPDVQWQHESLKPVLEPTYG
+                     IILYQEQVMQIAQVLSGYTLGGADMLRRAMGKKKPEEMAKQRSVFAEGAEKNGINAEL
+                     AMKIFDLVEKFAGYGFNKSHSAAYALVSYQTLWLKAHYPAEFMAAVMTADMDNTEKVV
+                     GLVDECWRMGLKILPPDINSGLYHFHVNDDGEIVYGIGAIKGVGEGPIEAIIEARNKG
+                     GYFRELFDLCARTDTKKLNRRVLEKLIMSGAFDRLGPHRAALMNSLGDALKAADQHAK
+                     AEAIGQADMFGVLAEEPEQIEQSYASCQPWPEQVVLDGERETLGLYLTGHPINQYLKE
+                     IERYVGGVRLKDMHPTERGKVITAAGLVVAARVMVTKRGNRIGICTLDDRSGRLEVML
+                     FTDALDKYQQLLEKDRILIVSGQVSFDDFSGGLKMTAREVMDIDEAREKYARGLAISL
+                     TDRQIDDQLLNRLRQSLEPHRSGTIPVHLYYQRADARARLRFGATWRVSPSDRLLNDL
+                     RGLIGSEQVELEFD"
+ORIGIN      
+        1 atgtctgaac cacgtttcgt acacctgcgg gtgcacagcg actactcgat gatcgatggc
+       61 ctggccaaaa ccgcaccgtt ggtaaaaaag gcggcggcgt tgggtatgcc agcactggcg
+      121 atcaccgatt tcaccaacct ttgtggtctg gtgaagttct acggagcggg acatggcgca
+      181 gggattaagc ctatcgtcgg ggcagatttt aacgtccagt gcgacctgct gggtgatgag
+      241 ttaacccacc tgacggtact ggcggcgaac aataccggct atcagaatct gacgttgctg
+      301 atctcaaaag cgtatcagcg cgggtacggt gccgccgggc cgatcatcga tcgcgactgg
+      361 cttatcgaat taaacgaagg gttgatcctt ctttccggcg gacgcatggg cgacgtcgga
+      421 cgcagtcttt tgcgtggtaa cagcgcgctg gtagatgagt gtgtcgcgtt ttatgaagaa
+      481 cacttcccgg atcgctattt tctcgagctg atccgcaccg gcaggccgga tgaagaaagc
+      541 tatctgcacg cggcggtgga actggcggaa gcgcgcggtt tgcccgtcgt ggcgaccaac
+      601 gacgtgcgct ttatcgacag cagcgacttt gacgcacacg aaatccgcgt cgcgatccac
+      661 gacggcttta ccctcgacga tcctaaacgc ccgcgtaact attcgccgca gcaatatatg
+      721 cgtagcgaag aggagatgtg tgagctgttt gccgacatcc ccgaagccct tgccaacacc
+      781 gttgagatcg ccaaacgctg taacgtaacc gtgcgtcttg gtgaatactt cctgccgcag
+      841 ttcccgaccg gggacatgag caccgaagat tatctggtca agcgtgcaaa agagggcctg
+      901 gaagagcgtc tggccttttt attccctgat gaggaagaac gtcttaagcg ccgcccggaa
+      961 tatgacgaac gtctggagac tgaacttcag gttatcaacc agatgggctt cccgggctac
+     1021 ttcctcatcg ttatggaatt tatccagtgg tcgaaagata acggcgtacc ggtagggcca
+     1081 ggccgtggct ccggtgcggg ttcactggtg gcctacgcgc tgaaaatcac cgacctcgat
+     1141 ccgctggaat ttgacctgct gttcgaacgt ttccttaacc cggaacgtgt ctccatgcct
+     1201 gacttcgacg ttgacttctg tatggagaaa cgcgatcagg ttatcgagca cgtagcggac
+     1261 atgtacggtc gtgatgcggt atcgcagatc atcaccttcg gtacaatggc ggcgaaagcg
+     1321 gtgatccgcg acgtaggccg cgtgctgggg catccgtacg gctttgtcga tcgtatctcg
+     1381 aaactgatcc cgcccgatcc ggggatgacg ctggcgaaag cgtttgaagc cgagccgcag
+     1441 ctgccggaaa tctacgaagc ggatgaagaa gttaaggcgc tgatcgacat ggcgcgcaaa
+     1501 ctggaagggg tcacccgtaa cgccggtaag cacgccggtg gggtggttat cgcgccgacc
+     1561 aaaattaccg attttgcgcc gctttactgc gatgaagagg gcaaacatcc ggtcacccag
+     1621 tttgataaaa gcgacgttga atacgccgga ctggtgaagt tcgacttcct tggtttgcgt
+     1681 acgctcacca tcatcaactg ggcgctggag atgatcaaca agcggcgggc gaagaatggc
+     1741 gagccgccgc tggatatcgc tgcgatcccg ctggatgata agaaaagctt cgacatgctg
+     1801 caacgctcgg aaaccacggc ggtattccag cttgaatcgc gcggcatgaa ggacctgatc
+     1861 aagcgtctac aacctgactg cttcgaagat atgatcgccc tagtggcact gttccgcccc
+     1921 ggtccgttgc aatcagggat ggtggataac tttatcgacc gtaaacatgg tcgtgaagag
+     1981 atctcctatc cggacgtaca gtggcagcat gaaagcctga aaccggtact ggagccaacc
+     2041 tacggcatta tcctgtatca ggaacaggtc atgcagattg cgcaggtgct ttctggttat
+     2101 accctcggtg gcgcggatat gctgcgtcgt gcgatgggta agaaaaagcc ggaagagatg
+     2161 gctaagcaac gttctgtatt tgctgaaggt gcagaaaaga acggaatcaa cgctgaactg
+     2221 gcgatgaaaa tcttcgacct ggtggagaaa ttcgctggtt acggatttaa caaatcgcac
+     2281 tctgcggcct atgctttggt gtcatatcaa acgttatggc tgaaagcgca ctatcctgcg
+     2341 gagtttatgg cggcggtaat gaccgccgat atggacaaca ccgagaaggt ggtgggtctg
+     2401 gtggatgagt gctggcggat ggggctgaaa atcctgccac cagatataaa ctccggtctt
+     2461 taccatttcc acgtcaacga cgacggcgaa atcgtgtatg gtattggcgc gatcaaaggg
+     2521 gtcggtgaag gtccgattga ggccatcatc gaagcccgta ataaaggcgg ctacttccgc
+     2581 gaactgtttg atctctgcgc ccgtaccgac accaaaaagt tgaaccgtcg cgtgctggaa
+     2641 aaactgatca tgtccggggc gtttgaccgt cttgggccac atcgcgcagc gctgatgaac
+     2701 tcgctgggcg atgcgttaaa agcggcagat caacacgcga aagcggaagc tatcggtcag
+     2761 gccgatatgt tcggcgtgct ggccgaagag ccggaacaaa ttgaacaatc ctacgccagc
+     2821 tgccaaccgt ggccggagca ggtggtatta gatggggaac gtgaaacgtt aggcctgtac
+     2881 ctgaccggac accctatcaa ccagtattta aaagagattg agcgttatgt cggaggcgta
+     2941 aggctgaaag acatgcaccc gacagaacgt ggtaaagtca tcacggctgc ggggctcgtt
+     3001 gttgccgcgc gggttatggt caccaagcgc ggcaatcgta tcggtatctg cacgctggat
+     3061 gaccgttccg ggcggctgga agtgatgttg tttactgacg ccctggataa ataccagcaa
+     3121 ttgctggaaa aagaccgcat acttatcgtc agcggacagg tcagctttga tgacttcagc
+     3181 ggtgggctta aaatgaccgc tcgcgaagtg atggatattg acgaagcccg ggaaaaatat
+     3241 gctcgcgggc ttgctatctc gctgacggac aggcaaattg atgaccagct tttaaaccga
+     3301 ctccgtcagt ctctggaacc ccaccgctct gggacaattc cagtacatct ctactatcag
+     3361 agggcggatg cacgcgcgcg gttgcgtttt ggcgcgacgt ggcgtgtctc tccgagcgat
+     3421 cgtttattaa acgatctccg tggcctcatt ggttcggagc aggtggaact ggagtttgac
+     3481 taa
+//
+
